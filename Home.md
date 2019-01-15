@@ -31,7 +31,10 @@ Ví dụ: hàm tìm Hạng (rank) của một ma trận
 Ví dụ: Luật xác định ma trận vuông: nếu 2 ma trận có số dòng bằng số cột thì đó là ma trận vuông
 { A: ma trận, A.m=A.n } => { A: Ma trận vuông }  
 
+### 2. Các loại sự kiện trên COKB   
+**Phương pháp Suy diễn tiến:** Suy diễn tiến (Forward Reasoning) Là phương pháp suy diễn hoạt động theo nguyên tắc dựa vào các sự kiện đã biết trước, sử dụng các luật mà phần giả thiết của luật khớp với các sự kiện đã cho trước, và tiếp tục như thế cho đến khi tìm ra kết quả mục tiêu hoặc không thể áp dụng luật nào khác 
 
+Công việc then chốt của quá trình suy diễn tiến nêu trên chính là quá trình SO KHỚP (matching) các sự kiện. Đối với các miền tri thức đơn giản, các sự kiện có dạng ký tự (char), số (integer, float, double) hay chuỗi (string) thì việc so khớp 2 sự kiện không có gì khó khăn. Tuy nhiên, với các sự kiện phức tạp hơn như các biểu thức, việc so khớp theo cách truyền thống là không thể. Do đó, trên mô hình COKB đã phân loại ra 12 loại sự kiện như sau: 
 
 
 
